@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday My Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Happy Birthday My Love Dharmeshrao ❤️✨</h1>
+  <img src="images/teddy.png" class="teddy">
+  <p>You are my safe place, my smile, my forever 🧸</p>
+
+  <a href="story.html" class="btn">Start Our Story 💛</a>
+</div>
+
+<script>
+  setInterval(() => {
+    const h = document.createElement("div");
+    h.className = "heart";
+    h.innerHTML = "❤️";
+    h.style.left = Math.random()*100 + "vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  },500);
+</script>
+
+</body>
+</html>

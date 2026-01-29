@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Story</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Our Story 🧸</h2>
+  <p>
+    From random talks to endless laughs,<br>
+    from small moments to big feelings…<br><br>
+    You became my favourite person without even trying 💛
+  </p>
+
+  <a href="gallery.html" class="btn">Our Memories 📸</a>
+</div>
+
+</body>
+</html>

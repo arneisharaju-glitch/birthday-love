@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #000;
+  color: gold;
+  text-align: center;
+}
+
+h1, h2 {
+  margin-top: 30px;
+}
+
+.container {
+  padding: 40px 20px;
+}
+
+.teddy {
+  width: 220px;
+  margin: 20px auto;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #ffd700;
+}
+
+.heart {
+  position: fixed;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from { bottom: -10px; opacity: 1; }
+  to { bottom: 100%; opacity: 0; }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  border: 2px solid gold;
+}
